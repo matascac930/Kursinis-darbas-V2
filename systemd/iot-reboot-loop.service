@@ -1,0 +1,10 @@
+[Unit]
+Description=Automatiniai perkrovimai R15 matavimui
+After=multi-user.target iot-collector.service
+
+[Service]
+Type=simple
+ExecStart=/opt/iot-gateway/tools/reboot_loop.sh
+
+[Install]
+WantedBy=multi-user.target

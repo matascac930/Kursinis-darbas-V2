@@ -1,0 +1,6 @@
+[Unit]
+Description=Paleidimo laiku ivertinimas (R15)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/iot-gateway/tools/boot_record.py --auto

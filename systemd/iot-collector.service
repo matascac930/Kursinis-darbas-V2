@@ -1,0 +1,21 @@
+[Unit]
+Description=IoT Gateway collector (surinkimo skriptas)
+After=network.target mosquitto.service
+Wants=mosquitto.service
+StartLimitIntervalSec=10s
+StartLimitBurst=5
+
+[Service]
+Type=notify
+NotifyAccess=main
+User=iotgw
+Group=iotgw
+StateDirectory=iot-gateway
+Environment=PYTHONUNBUFFERED=1
+Environment=MQTT_HOST=127.0.0.1
+ExecStart=/usr/bin/python3 /opt/iot-gateway/src/collector.py
+Restart=always
+SyslogIdentifier=iot-collector
+
+[Install]
+WantedBy=multi-user.target

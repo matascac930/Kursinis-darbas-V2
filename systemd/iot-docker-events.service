@@ -1,0 +1,10 @@
+[Unit]
+Description=Docker die/start ivykiai i journald (R4, Docker konfiguracija)
+After=docker.service
+Requires=docker.service
+
+[Service]
+ExecStart=/usr/bin/docker events --filter container=iot-collector --filter event=die --filter event=start --format "IOTEVT DOCKER {{.Action}} real_ns={{.TimeNano}}"
+Restart=always
+RestartSec=1s
+SyslogIdentifier=iot-docker-events

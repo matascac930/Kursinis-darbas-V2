@@ -1,0 +1,9 @@
+[Unit]
+Description=Paleidimo ivertinimas po 60 s nuo paleidimo
+
+[Timer]
+OnBootSec=60
+Unit=iot-boot-record.service
+
+[Install]
+WantedBy=timers.target
