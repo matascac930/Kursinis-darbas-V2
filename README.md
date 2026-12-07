@@ -12,7 +12,7 @@ funkcionalumui užtikrinti“ praktinė dalis. Skirta Debian 13 virtualiai maši
     sudo /opt/iot-gateway/tools/use_config.sh sysd-100ms
 
 VM sustojimai (pvz., užmigo kompiuteris) aptinkami automatiškai: `injector.py series` kartoja bandymą, kol bus N tinkamų.
-Pilną eksperimento eigą žr. „IoT_Gateway_eksperimento_planas.pdf“.
+Pilną eksperimento eigą žr. „IoT_Gateway_plan.pdf“.
 
 ## Komponentai
 
